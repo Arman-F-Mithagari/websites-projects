@@ -1,0 +1,79 @@
+body {
+    font-family: Arial;
+    margin: 0;
+    background: rgb(238, 234, 248);
+}
+
+.container {
+    width: 90%;
+    max-width: 500px;
+    margin: auto;
+    padding: 20px;
+    border: 3px solid #ccc;
+    /* justify-content: center;
+    align-items: center; */
+    background-color: rgb(214, 204, 241);
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    line-height: 100px;
+    border-radius: 50px;
+}
+
+#container {
+    width: 90%;
+    max-width: 800px;
+    margin: auto;
+    padding: 20px;
+    border: 3px solid #ccc;
+    /* justify-content: center;
+    align-items: center; */
+    background-color: rgb(214, 204, 241);
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    line-height: 100px;
+    border-radius: 50px;
+}
+
+/* #login-form.input-form, #register-form.input-form {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+} */
+
+#username, #password {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    box-sizing: border-box;
+    border-radius: 5px;
+}
+
+input, button {
+    padding: 12px;
+    margin: 8px 0;
+    width: 50%;
+}
+
+button {
+    background: blue;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+table {
+    width: 100%;
+    background: white;
+}
+
+td, th {
+    padding: 10px;
+    text-align: center;
+}
