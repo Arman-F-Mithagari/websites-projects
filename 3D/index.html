@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Real-Time 3D Particle System with Hand Tracking</title>
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Three.js & MediaPipe Dependencies -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@mediapipe/camera_utils/camera_utils.js" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@mediapipe/hands/hands.js" crossorigin="anonymous"></script>
+</head>
+<body>
+
+  <div id="canvas-container"></div>
+
+  <div id="ui-container">
+    <h2>Particle System</h2>
+    <div class="control-group">
+      <label for="shape-select">Shape Template</label>
+      <select id="shape-select">
+        <option value="galaxy">Spiral Galaxy</option>
+        <option value="torus">Torus Knot</option>
+        <option value="saturn">Saturn Planet</option>
+        <option value="heart">3D Heart</option>
+        <option value="flower">Rose Flower</option>
+        <option value="fireworks">Fireworks Burst</option>
+      </select>
+    </div>
+    <div class="control-group">
+      <label>Gesture Tracking</label>
+      <div id="gesture-status">Initializing Camera...</div>
+      <div class="metric" id="zoom-metric">Zoom Distance: 75.0</div>
+    </div>
+  </div>
+
+  <div id="webcam-container">
+    <video id="webcam" playsinline></video>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
