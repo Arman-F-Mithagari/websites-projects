@@ -1,0 +1,32 @@
+﻿# Java / Maven build output
+**/target/
+**/build/
+
+# IDE settings
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+.classpath
+.project
+.settings/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Logs and temporary files
+*.log
+*.tmp
+*.swp
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+
+# Java runtime artifacts
+hs_err_pid*.log
+replay_pid*.log
