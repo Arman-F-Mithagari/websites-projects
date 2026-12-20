@@ -1,0 +1,95 @@
+body {
+      margin: 0;
+      overflow: hidden;
+      background-color: #020205;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      color: #fff;
+    }
+    #canvas-container {
+      width: 100vw;
+      height: 100vh;
+      position: absolute;
+      top: 0;
+      left: 0;
+      z-index: 1;
+    }
+    #ui-container {
+      position: absolute;
+      top: 20px;
+      left: 20px;
+      z-index: 10;
+      background: rgba(10, 10, 18, 0.85);
+      backdrop-filter: blur(12px);
+      padding: 18px 22px;
+      border-radius: 14px;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      box-shadow: 0 12px 40px rgba(0, 0, 0, 0.5);
+      min-width: 260px;
+    }
+    h2 {
+      margin: 0 0 12px 0;
+      font-size: 1rem;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      color: #a855f7;
+    }
+    .control-group {
+      margin-bottom: 12px;
+    }
+    label {
+      display: block;
+      font-size: 0.75rem;
+      margin-bottom: 6px;
+      color: #94a3b8;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+    select {
+      width: 100%;
+      padding: 10px 12px;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      color: #fff;
+      border-radius: 8px;
+      outline: none;
+      font-size: 0.85rem;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+    select:hover {
+      border-color: #a855f7;
+      background: rgba(255, 255, 255, 0.1);
+    }
+    #webcam-container {
+      position: absolute;
+      bottom: 20px;
+      right: 20px;
+      z-index: 10;
+      width: 180px;
+      height: 135px;
+      border-radius: 12px;
+      overflow: hidden;
+      border: 2px solid rgba(168, 85, 247, 0.4);
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.6);
+      background: #000;
+    }
+    #webcam {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transform: scaleX(-1);
+    }
+    #gesture-status {
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: #38bdf8;
+      padding: 6px 10px;
+      background: rgba(56, 189, 248, 0.1);
+      border-radius: 6px;
+      display: inline-block;
+    }
+    .metric {
+      font-size: 0.75rem;
+      color: #64748b;
+      margin-top: 6px;
+    }
